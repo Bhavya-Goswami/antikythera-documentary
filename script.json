@@ -1,0 +1,81 @@
+{
+  "video_specs": {
+    "resolution": [1080, 1920],
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_seconds": 90,
+    "format": "mp4",
+    "codec": "h264",
+    "audio_codec": "aac",
+    "lead_in_seconds": 1.0
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "start": 0,
+      "end": 10,
+      "narration": "Over 2,000 years ago, someone built a machine that could predict the movements of the heavens. Then, it disappeared beneath the sea.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "dark ambient swell"
+    },
+    {
+      "id": "S2",
+      "start": 10,
+      "end": 23,
+      "narration": "When divers discovered the wreck near the Greek island of Antikythera in 1901, they recovered something extraordinary: fragments of a heavily corroded bronze machine.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "low tech ambient"
+    },
+    {
+      "id": "S3",
+      "start": 23,
+      "end": 38,
+      "narration": "But this wasn't an ordinary ancient object. Hidden inside were dozens of precisely arranged bronze gears.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "mechanical ticks begin"
+    },
+    {
+      "id": "S4",
+      "start": 38,
+      "end": 57,
+      "narration": "By turning a hand-operated input, the mechanism could represent complex astronomical cycles, including the movements of the Moon and the timing of eclipses.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "warm bronze tones"
+    },
+    {
+      "id": "S5",
+      "start": 57,
+      "end": 73,
+      "narration": "The mechanism represented astronomical cycles that required remarkable mathematical and mechanical knowledge. Its surviving remains reveal engineering sophistication far beyond what many people associate with the ancient world.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "dynamic"
+    },
+    {
+      "id": "S6",
+      "start": 73,
+      "end": 85,
+      "narration": "Today, this ancient machine is considered the oldest known surviving geared astronomical calculator. Its inventor remains unknown, but its engineering continues to fascinate researchers.",
+      "narration_voice": "Samantha",
+      "gap_after": 0,
+      "theme_music": "ceremonial swell"
+    },
+    {
+      "id": "S7",
+      "start": 85,
+      "end": 90,
+      "narration": "",
+      "narration_voice": null,
+      "gap_after": 0,
+      "theme_music": "fade out"
+    }
+  ],
+  "notes": [
+    "Scene boundaries approximate; narration audio trimmed to fit scene windows.",
+    "Total target: 90.0s; video specs: 1080x1920, 9:16, 30fps, MP4, H.264, AAC."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "antikythera-documentary",
+  "version": "1.0.0",
+  "description": "Cinematic 3D historical documentary: The Antikythera Mechanism (90 s), made with Three.js + GSAP, rendered via headless Chrome.",
+  "private": true,
+  "scripts": {
+    "serve": "node scripts/serve.js",
+    "render": "node scripts/render.js",
+    "preview": "node scripts/preview.sh"
+  },
+  "dependencies": {
+    "three": "0.166.0",
+    "gsap": "^3.12.5",
+    "puppeteer-core": "^22.15.0"
+  },
+  "devDependencies": {}
+}

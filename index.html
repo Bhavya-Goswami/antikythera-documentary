@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, height=device-height, viewport-fit=cover, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+<meta name="description" content="A cinematic 3D historical documentary about the Antikythera Mechanism, the oldest surviving geared astronomical calculator.">
+<title>The Antikythera Mechanism — A Cinematic Historical Documentary</title>
+<link rel="stylesheet" href="/src/styles.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+  <!-- 3D canvas (the mechanism star of the video) -->
+  <canvas id="mainCanvas"></canvas>
+  <!-- Motion graphics & titles (DOM overlay, synced to timeline) -->
+  <div id="overlays"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "gsap": "/node_modules/gsap/dist/gsap.js"
+    }
+  }
+  </script>
+  <script src="/node_modules/gsap/dist/gsap.min.js"></script>
+  <script type="module" src="/src/overlays.js"></script>
+  <script type="module" src="/src/mechanism.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
