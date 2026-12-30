@@ -1,7 +1,7 @@
 {
   "video_specs": {
-    "resolution": [1080, 1920],
-    "aspect_ratio": "9:16",
+    "resolution": [1920, 1080],
+    "aspect_ratio": "16:9",
     "fps": 30,
     "duration_seconds": 90,
     "format": "mp4",
@@ -76,6 +76,6 @@
   ],
   "notes": [
     "Scene boundaries approximate; narration audio trimmed to fit scene windows.",
-    "Total target: 90.0s; video specs: 1080x1920, 9:16, 30fps, MP4, H.264, AAC."
+    "Total target: 90.0s; video specs: 1920x1080, 16:9, 30fps, MP4, H.264, AAC."
   ]
 }

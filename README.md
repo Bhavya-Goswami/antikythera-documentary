@@ -6,7 +6,7 @@ calculator. Built end-to-end with **code only**: Three.js (3D reconstruction),
 GSAP (for selected sequences), puppeteer-core + Google Chrome (deterministic
 headless frame capture), ffmpeg (video + audio).
 
-- Video: 1080×1920, 9:16, 30 fps, MP4, H.264 + AAC — `render/antikythera_mechanism.mp4`
+- Video: 1920×1080, 16:9, 30 fps, MP4, H.264 + AAC — `render/antikythera_mechanism.mp4`
 - Narrated with **Samantha** (macOS `say`, voice of a premium documentary style)
 - 7 scenes: Discovery → Mystery → Reveal → How It Worked → Engineering → Final Reveal → Credits
 
@@ -14,7 +14,7 @@ headless frame capture), ffmpeg (video + audio).
 
 | File | Meaning |
 |------|---------|
-| `render/antikythera_mechanism.mp4` | Final video (tbd. by muxing) |
+| `render/antikythera_mechanism.mp4` | Final video (1920×1080, 90 s, ~260 MB) |
 | `render/frames/frame_%05d.jpg` | 2,701 raw frames, 1920×1080, 30 fps (input to the video) |
 | `render/audio/final_sound.wav` | Full narration + sound-design mix (90 s, 44.1 kHz mono) |
 | `render/audio/narration_S*.wav` | Per-scene narration (Samantha via macOS `say`) |
